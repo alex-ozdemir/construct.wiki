@@ -93,4 +93,4 @@ After typing it into the library editor, you can reset the shell to use it.
 
 You've seen how to use the built-in constructions `circle`, `line`, and `segment`. You've also seen how to use `intersection`. You've seen how to write and use your own constructions. This is a powerful set of tools that will allow you to do many things.
 
-If you're interested in learning more, check-out the next lesson.
+If you're interested in learning more, check-out the next lesson on [[Shapes|Shapes]]
