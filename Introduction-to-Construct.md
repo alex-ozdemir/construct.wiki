@@ -1,6 +1,6 @@
 # Introduction to Construct (web version)
 
-Construct is a tool for manipulating classical geometric objects: points, lines, circles, etc.
+Construct is a tool for manipulating classical geometric objects: points, lines, circles, etc. You can find it online [here](https://www.cs.hmc.edu/~aozdemir/construct/).
 
 There are two ways to create geometric objects in Construct:
 1. New points can be created by clicking on the canvas.
